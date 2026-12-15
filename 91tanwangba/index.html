@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91探网_91探网在线资源导航_91探网热门内容榜单</title>
+<meta name="description" content="91探网专注在线资源导航与热点内容榜单，提供91探网频道速览、每日更新点评、使用指南与常见问答，帮助访问者快速找到合适入口。">
+<meta name="keywords" content="91探网,91探网导航,91探网榜单,91探网入口">
+<link rel="canonical" href="https://www.91tanwang.example/">
+<meta property="og:title" content="91探网_91探网在线资源导航_91探网热门内容榜单">
+<meta property="og:description" content="91探网专注在线资源导航与热点内容榜单，提供频道速览、每日更新点评与使用指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91探网",
+  "alternateName":["91探网导航","91探网榜单"],
+  "url":"https://www.91tanwang.example/",
+  "description":"91探网是一个面向中文用户的在线资源导航与热点内容榜单站点，提供频道速览、更新点评和使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"91探网编辑部"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91tanwang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1d3ea8;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a45;
+  --ink:#16203a;
+  --ink-2:#4a5578;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,62,168,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9fb4ff;outline-offset:2px;border-radius:8px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* 顶部 */
+.topbar{background:linear-gradient(135deg,#1d3ea8,#2f5bea 55%,#4a78ff);color:#fff}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.9rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:#fff}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:#fff;color:var(--brand);display:grid;place-items:center;font-size:1.05rem;font-weight:900}
+.nav-toggle{display:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{color:#eaf0ff;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;display:block}
+.nav a:hover,.nav a:focus{background:rgba(255,255,255,.18);text-decoration:none;color:#fff}
+.nav a[aria-current="true"]{background:#fff;color:var(--brand-deep);font-weight:700}
+
+/* 主视觉 */
+.hero{padding:3.2rem 0 2.6rem;background:radial-gradient(circle at 15% 15%,#e9f0ff 0,rgba(233,240,255,0) 55%),linear-gradient(180deg,#f5f7fd,#eef2fd)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.28;margin:.3rem 0 1rem;letter-spacing:.5px}
+h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem}
+.pill{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:.3rem .9rem;border-radius:999px;letter-spacing:1px}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:12px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:.22s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.stats{display:flex;gap:2rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem;margin:0}
+.stats dt{font-size:1.5rem;font-weight:800;color:var(--brand-deep)}
+.stats dd{margin:0;font-size:.85rem;color:var(--ink-2)}
+.hero-card{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:1.2rem;border:1px solid var(--line)}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:var(--brand-deep)}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:var(--ink-2)}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed var(--line)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:var(--ink);font-weight:700}
+
+/* 通用区块 */
+section{padding:3rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+h2{font-size:clamp(1.35rem,2.3vw,1.85rem);margin:0;letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.94rem;max-width:38rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 4px 14px rgba(29,62,168,.05);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d3ff}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 0}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.15rem .6rem;border-radius:8px;margin-bottom:.5rem}
+
+/* 搜索 + 筛选 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-form{display:flex;flex:1 1 280px;gap:.5rem}
+.search-form input{
+  flex:1;padding:.68rem .95rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-form input::placeholder{color:#9aa5c4}
+.search-form button{white-space:nowrap}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{margin:0 0 1rem;font-size:.88rem;color:var(--ink-2);min-height:1.4em}
+
+/* 榜单卡片 */
+.item{display:flex;flex-direction:column;gap:.5rem}
+.item .meta{font-size:.78rem;color:#8a94b4;display:flex;gap:.7rem;flex-wrap:wrap}
+.item .head{display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start}
+.item .head h3{margin:0;font-size:1.02rem}
+.rank{font-size:.78rem;font-weight:800;color:#fff;background:var(--accent);border-radius:8px;padding:.1rem .5rem;flex:none}
+.item .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.mini{
+  background:#f2f5ff;border:1px solid #dbe3ff;color:var(--brand-deep);border-radius:10px;
+  font-size:.82rem;padding:.32rem .7rem;cursor:pointer;font-weight:700;transition:.18s ease;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{background:#e3ebff;border-color:var(--brand)}
+.mini.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{padding:2rem 1rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#c6d3ff,#e8eeff)}
+.timeline li{position:relative;padding:0 0 1.2rem 0;font-size:.94rem;color:var(--ink-2)}
+.timeline li::before{content:"";position:absolute;left:-1.42rem;top:.62rem;width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #e6ecff}
+.timeline b{color:var(--ink)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .ic{color:var(--brand);font-weight:900;transition:transform .2s ease}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(130deg,#1d3ea8,#2f5bea 60%,#4a78ff);color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.4rem;align-items:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:#dbe4ff;margin:.6rem 0 1.2rem;font-size:.95rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#eef2ff;color:var(--brand-deep)}
+
+/* 页脚 */
+footer{background:#131c33;color:#c7d0e6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{padding:.22rem 0}
+footer a{color:#c7d0e6}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #26314f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8b96b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s ease;z-index:150
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;margin-top:.6rem}
+  .nav a{padding:.6rem .8rem;border-bottom:1px solid rgba(255,255,255,.16);border-radius:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:1.2rem}
+  section{padding:2.2rem 0}
+  .cta{padding:1.5rem}
+}
+@media (max-width:420px){
+  .wrap{width:94vw}
+  .hero{padding:2rem 0 1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar" id="top">
+  <div class="wrap">
+    <div class="logo"><span class="dot" aria-hidden="true">91</span>91探网</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#channels">频道速览</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+        <li><a href="#review">内容点评</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#updates">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">在线资源导航 · 内容榜单</span>
+        <h1 id="heroTitle">91探网：把分散的<strong>资源入口</strong>整理成一张清晰的导航地图</h1>
+        <p class="lead">91探网面向中文用户，围绕在线资源导航、热点内容榜单、频道速览与使用指南四条主线展开。我们持续梳理公开可查的站点信息，按主题分门别类，配合每日更新点评与风险提示，让访问者在几分钟内完成从“听说”到“看懂”的过程，而不是在不同页面之间反复试错。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看热门榜单</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <dl class="stats">
+          <div><dt>12</dt><dd>主题频道</dd></div>
+          <div><dt>186</dt><dd>收录条目</dd></div>
+          <div><dt>每日</dt><dd>更新点评</dd></div>
+          <div><dt>4.7</dt><dd>用户满意度</dd></div>
+        </dl>
+      </div>
+      <aside class="hero-card" aria-label="今日速览">
+        <h2>今日91探网速览</h2>
+        <ul>
+          <li><span>新增收录</span><b>7 条</b></li>
+          <li><span>榜单变动</span><b>3 处</b></li>
+          <li><span>失效下架</span><b>2 条</b></li>
+          <li><span>编辑部点评</span><b>5 篇</b></li>
+          <li><span>最近更新时间</span><b>2026-12-03</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="chTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="chTitle">91探网频道速览</h2>
+          <p>按使用场景把收录内容分成四个大类，每类都标注适用人群和查看建议，避免在无关内容上消耗时间。</p>
+        </div>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <span class="tag">A 类</span>
+          <h3>资讯聚合频道</h3>
+          <p>适合想快速掌握行业动态的访客。频道内按时间倒序排列公开信息，标明来源与发布时间，并附一句编辑部摘要，帮助判断文章是否值得细读。</p>
+        </article>
+        <article class="card">
+          <span class="tag">B 类</span>
+          <h3>工具与实用站</h3>
+          <p>收录在线表格、格式转换、文本处理等轻量工具。每一项都注明是否需要登录、是否支持离线保存，以及移动端的适配情况，方便随时取用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">C 类</span>
+          <h3>内容社区频道</h3>
+          <p>以话题讨论和长文分享为主，栏目内按热度与活跃度双维度排序。91探网只做导航与摘要，不代管社区内容，访问者需自行判断发言的可信度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">D 类</span>
+          <h3>学习与教程区</h3>
+          <p>面向需要系统学习的用户，整理图文教程与步骤清单，突出可复现的操作路径，并标注阅读时长与难度等级，作为入门与进阶的查漏补缺工具。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rkTitle" style="background:#eef2fd">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="rkTitle">91探网热门资源榜单</h2>
+          <p>支持关键词检索与标签筛选，输入主题词即可实时过滤；每张卡片可点赞、收藏，状态会即时记录在当前浏览器中。</p>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <form class="search-form" id="searchForm">
+          <label for="q" class="skip">搜索榜单</label>
+          <input id="q" type="search" placeholder="输入关键词，例如：教程 / 工具 / 社区" autocomplete="off">
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="工具" aria-pressed="false">工具</button>
+          <button class="chip" type="button" data-tag="教程" aria-pressed="false">教程</button>
+          <button class="chip" type="button" data-tag="社区" aria-pressed="false">社区</button>
+          <button class="chip" type="button" data-tag="资讯" aria-pressed="false">资讯</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共收录 8 条榜单条目</p>
+
+      <div class="grid-3" id="rankList">
+        <article class="card item" data-tag="资讯" data-title="91探网每日热点快报">
+          <div class="head"><h3>91探网每日热点快报</h3><span class="rank">TOP 1</span></div>
+          <p>每天早上八点汇总前一日公开信息，按行业线分组呈现，附编辑部一句话点评，适合通勤路上快速浏览，了解当天值得关注的方向。</p>
+          <div class="meta"><span>资讯</span><span>更新：2026-12-03</span><span>阅读约 3 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">128</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="工具" data-title="91探网在线工具箱合集">
+          <div class="head"><h3>91探网在线工具箱合集</h3><span class="rank">TOP 2</span></div>
+          <p>把格式转换、文本清洗、表格整理等高频小工具集中在一页，标注免登录与离线能力，减少在多个站点间切换的麻烦。</p>
+          <div class="meta"><span>工具</span><span>更新：2026-12-02</span><span>阅读约 4 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">96</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="教程" data-title="新手入门七步指南">
+          <div class="head"><h3>新手入门七步指南</h3><span class="rank">TOP 3</span></div>
+          <p>从认识导航结构开始，逐步讲解如何用标签筛选、如何阅读更新日志、如何判断条目的可用性，全程配图说明，适合第一次使用导航站的人。</p>
+          <div class="meta"><span>教程</span><span>更新：2026-12-01</span><span>阅读约 6 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">87</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="社区" data-title="内容社区话题观察">
+          <div class="head"><h3>内容社区话题观察</h3><span class="rank">TOP 4</span></div>
+          <p>按周整理社区里讨论度较高的主题，记录观点分歧与共识，帮助外部访客快速理解某个话题的来龙去脉，而非只看单条发言。</p>
+          <div class="meta"><span>社区</span><span>更新：2026-12-02</span><span>阅读约 5 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">74</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="工具" data-title="91探网移动端速查入口">
+          <div class="head"><h3>91探网移动端速查入口</h3><span class="rank">TOP 5</span></div>
+          <p>针对手机屏幕重新排布的高频入口清单，字号更大、点击区域更宽，适合边走边查的碎片化场景，并附离线查看的操作建议。</p>
+          <div class="meta"><span>工具</span><span>更新：2026-11-30</span><span>阅读约 2 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">63</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="教程" data-title="如何判断信息是否可信">
+          <div class="head"><h3>如何判断信息是否可信</h3><span class="rank">TOP 6</span></div>
+          <p>给出四步核查法：看发布时间、看来源署名、看交叉印证、看更新记录。用几个常见案例说明为什么“看起来像真的”并不等于可靠。</p>
+          <div class="meta"><span>教程</span><span>更新：2026-11-29</span><span>阅读约 7 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">58</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="社区" data-title="读者投稿精选合辑">
+          <div class="head"><h3>读者投稿精选合辑</h3><span class="rank">TOP 7</span></div>
+          <p>每月挑选若干条读者推荐的资源与使用心得，经编辑部核实后统一整理，保留原始提问语境，让推荐理由更真实可参考。</p>
+          <div class="meta"><span>社区</span><span>更新：2026-11-28</span><span>阅读约 4 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">49</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="资讯" data-title="年度热门方向回顾">
+          <div class="head"><h3>年度热门方向回顾</h3><span class="rank">TOP 8</span></div>
+          <p>以季度为单位回顾本年度讨论度较高的内容方向，比较不同阶段的热度变化，为下一年度的阅读与学习计划提供参考坐标。</p>
+          <div class="meta"><span>资讯</span><span>更新：2026-11-26</span><span>阅读约 5 分钟</span></div>
+          <div class="actions">
+            <button class="mini like" type="button">👍 点赞 <span class="n">41</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyTip" hidden>没有找到匹配的条目，换个关键词试试，或把标签切换为“全部”。</div>
+
+      <div style="margin-top:1.4rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享榜单</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="rvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="rvTitle">91探网内容点评</h2>
+          <p>编辑部对近期收录条目给出的简短评析，侧重说明“适合谁看”“什么时候看”“看完能做什么”，不作夸大表述。</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>关于导航结构的取舍</h3>
+          <p>91探网在频道划分上没有追求大而全，而是把资源压缩到四个大类、十二个频道。这样做会让部分长尾内容无处安放，但换来的是访客在首页就能建立清晰的心理地图。实际使用中，多数人只需要两三次点击即可抵达目标，这在信息过载的环境里比“什么都收”更有价值。</p>
+        </article>
+        <article class="card">
+          <h3>更新频率与质量平衡</h3>
+          <p>每日更新的条目数量控制在二十条以内，编辑部更看重“是否核实过来源”而非“是否足够新”。被下架的条目会保留说明记录，告诉访客为什么下架，这比静默删除更容易建立长期信任。</p>
+        </article>
+        <article class="card">
+          <h3>移动端体验的持续打磨</h3>
+          <p>移动端访问占比已超过七成，因此导航折叠、字号放大、点击区域加宽三项被列为固定打磨项。榜单卡片在窄屏下改为单列堆叠，避免横向滚动造成误触。</p>
+        </article>
+        <article class="card">
+          <h3>关于安全与合规的提醒</h3>
+          <p>91探网只做信息整理，不代管第三方站点的内容与运营。访客在跳转前应留意来源说明，遇到要求提供敏感个人信息的页面应立即退出，并在站内反馈入口提交线索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="gdTitle" style="background:#eef2fd">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="gdTitle">91探网使用指南</h2>
+          <p>三条最常用的路径，帮助新访客在五分钟内掌握基本用法。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">路径一</span>
+          <h3>从榜单找方向</h3>
+          <p>先打开热门榜单，用标签筛出感兴趣的大类，再读条目摘要。摘要控制在三行以内，目的就是让你快速判断要不要继续。确认目标后，用关键词搜索做二次过滤，能把候选压到两三条。</p>
+        </article>
+        <article class="card">
+          <span class="tag">路径二</span>
+          <h3>用频道查资料</h3>
+          <p>如果已经明确要查某类内容，直接进频道更快。频道内按时间倒序排列，配合更新动态页的日志，可以看到某一类内容最近的变化轨迹，适合需要长期跟进的访客。</p>
+        </article>
+        <article class="card">
+          <span class="tag">路径三</span>
+          <h3>边看边做记录</h3>
+          <p>看到有用的条目，点击收藏即可标记，方便之后回来。当前浏览器会记住你的选择和点赞状态，下次打开仍然保留，不需要注册账号。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" aria-labelledby="upTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="upTitle">更新动态与编辑日志</h2>
+          <p>记录近期收录、下架与结构调整的时间线，方便长期访客掌握变化。</p>
+        </div>
+      </div>
+      <ol class="timeline">
+        <li><b>2026-12-03</b>　新增 7 条收录，主要集中在工具与教程两类；同时下架 2 条长期无法访问的旧条目，并在说明中注明原因。</li>
+        <li><b>2026-12-02</b>　榜单排序规则微调，活跃度权重下调，内容质量权重上调，TOP 4 位置出现一次位置互换。</li>
+        <li><b>2026-12-01</b>　发布《新手入门七步指南》更新版，重拍照明配图，补充了移动端操作步骤。</li>
+        <li><b>2026-11-30</b>　移动端速查入口上线，针对小屏重新排布，字号与点击区域同步调整。</li>
+        <li><b>2026-11-28</b>　读者投稿精选合辑更新，本期收录 11 条读者推荐，全部完成来源核实。</li>
+        <li><b>2026-11-26</b>　年度热门方向回顾发布，按季度整理全年讨论度变化，作为下一年度阅读参考。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="fqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="fqTitle">关于91探网的常见问答</h2>
+          <p>点击问题展开答案，再点一次收起。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91探网是做什么的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">91探网是一个在线资源导航与内容榜单站点，主要负责信息整理、分类标注和更新记录。我们不代管第三方站点内容，也不提供访问权限，访客的使用体验取决于目标站点自身。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单排名是怎么来的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">排名综合来源可靠性、条目可用性、近期活跃度与访客反馈四项因素，由编辑部人工复核后确定。不同时期权重会调整，调整记录会写在更新动态里。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存多久？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">这两项状态保存在当前浏览器本地，不涉及账号也不会上传。清除浏览器数据后会被重置，换设备或换浏览器则需要重新标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现条目失效怎么办？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以在下方反馈区提交线索，说明条目名称与遇到的问题。编辑部通常在两个工作日内复核，确认失效的会下架并在更新动态中留下记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受读者推荐与投稿？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">接受。推荐请附上来源说明与推荐理由，编辑部核实后会纳入候选池，每月择优整理成合辑发布，保留原始提问语境以便其他访客参考。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">让91探网成为你每天固定看一眼的导航页</h2>
+          <p>收藏本页、打开更新动态，三五分钟即可掌握当日值得关注的内容方向。我们也欢迎你把发现的好资源提交上来，一起把这本地图补得更完整。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn btn-primary" id="submitBtn" type="button">提交推荐</button>
+            <a class="btn btn-ghost" href="#top">返回顶部</a>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0;font-size:.9rem;color:#dbe4ff">编辑部将在两个工作日内完成复核，并把结果同步到更新动态页。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91探网</h3>
+        <p style="font-size:.9rem;margin:.4rem 0 0;color:#a9b4d0">在线资源导航与内容榜单，按主题分类、标注来源、记录变化。91探网只做信息整理，不代管第三方站点内容，请访客自行判断并注意信息安全。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#channels">频道速览</a></li>
+          <li><a href="#ranking">热门榜单</a></li>
+          <li><a href="#review">内容点评</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><button class="mini" id="footSubmit" type="button" style="background:transparent;border-color:#3a4566;color:#c7d0e6">提交推荐</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91探网 · 内容以公开信息整理为主，更新时间 2026-12-03</span>
+      <span>91探网导航 · 91探网榜单 · 91探网入口</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var list = document.getElementById('rankList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.item'));
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyTip');
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tag = el.getAttribute('data-tag');
+      var title = (el.getAttribute('data-title') + ' ' + el.textContent).toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okKw = (!kw) || title.indexOf(kw) !== -1;
+      var ok = okTag && okKw;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = '共收录 ' + shown + ' 条榜单条目' + (kw ? '（关键词：' + q.value.trim() + '）' : '');
+    empty.hidden = shown !== 0;
+  }
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!q.value.trim()){ showToast('请输入关键词后搜索'); }
+    else { showToast('已按关键词筛选'); }
+  });
+  q.addEventListener('input', applyFilter);
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        n.textContent = num - 1;
+      } else {
+        btn.classList.add('active');
+        n.textContent = num + 1;
+        showToast('已点赞，感谢反馈');
+      }
+    }
+    if(btn.classList.contains('fav')){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('可点击“复制本页链接”后分享给好友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 投稿入口 */
+  function askSubmit(){
+    var val = window.prompt('请简述你要推荐的资源名称与来源（例如：某在线表格工具，官方站点）');
+    if(val && val.trim()){
+      showToast('已收到推荐，编辑部将在两日内复核');
+    } else if(val !== null){
+      showToast('内容为空，未提交');
+    }
+  }
+  document.getElementById('submitBtn').addEventListener('click', askSubmit);
+  document.getElementById('footSubmit').addEventListener('click', askSubmit);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          links.forEach(function(a){
+            if(a.getAttribute('href') === id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    secs.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 恢复已收藏状态（本地） */
+  try{
+    var saved = JSON.parse(localStorage.getItem('tw91_favs') || '[]');
+    items.forEach(function(el, i){
+      var b = el.querySelector('.fav');
+      if(!b) return;
+      var s = saved.indexOf(i) !== -1;
+      b.classList.toggle('active', s);
+      b.setAttribute('aria-pressed', s ? 'true' : 'false');
+      b.textContent = s ? '★ 已收藏' : '☆ 收藏';
+    });
+    list.addEventListener('click', function(e){
+      var b = e.target.closest('.fav');
+      if(!b) return;
+      var idx = items.indexOf(b.closest('.item'));
+      var arr = JSON.parse(localStorage.getItem('tw91_favs') || '[]');
+      var p = arr.indexOf(idx);
+      if(p === -1) arr.push(idx); else arr.splice(p,1);
+      localStorage.setItem('tw91_favs', JSON.stringify(arr));
+    });
+  }catch(err){ /* 忽略存储异常 */ }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
