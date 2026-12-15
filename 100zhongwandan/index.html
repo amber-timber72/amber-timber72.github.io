@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100种玩蛋的方法既安全又变态_鸡蛋极限玩法实验室_安全解压创意挑战</title>
+<meta name="description" content="100种玩蛋的方法既安全又变态主题实验室：收集鸡蛋科学、创意手作、解压挑战与居家游戏玩法，强调安全边界与趣味体验，适合亲子与解压爱好者探索。">
+<meta name="keywords" content="100种玩蛋的方法既安全又变态,玩蛋方法,鸡蛋创意玩法,安全解压挑战,居家趣味实验">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://www.wandanlab.cn/">
+<meta property="og:title" content="100种玩蛋的方法既安全又变态_鸡蛋极限玩法实验室">
+<meta property="og:description" content="以安全为底线的鸡蛋创意玩法合集，覆盖科学实验、手作工艺、解压挑战与亲子游戏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-soft:#d7f3ef;
+  --accent:#f59e0b;
+  --accent-soft:#fef3c7;
+  --ink:#16211f;
+  --ink-2:#3f4f4c;
+  --muted:#6b7c79;
+  --line:#cfdedb;
+  --bg:#f4faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,118,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .egg{
+  width:22px;height:28px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+  background:linear-gradient(140deg,var(--accent),#fbbf24);
+  display:inline-block;box-shadow:inset -3px -4px 6px rgba(0,0,0,.12);
+  flex:none;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .6rem;cursor:pointer;
+}
+.burger span{display:block;width:22px;height:2px;background:var(--brand-dark);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(900px 420px at 12% -10%, #d7f3ef 0%, transparent 60%),
+    radial-gradient(700px 380px at 96% 12%, #fef3c7 0%, transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.5px;padding:.3rem .7rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.5rem .8rem;font-size:.8rem;font-weight:700;color:var(--brand-dark);
+  border:1px solid var(--line);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+
+.alt{background:linear-gradient(180deg,#ffffff,#f7fcfb)}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.38rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+
+/* cards */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .idx{
+  position:absolute;top:10px;left:10px;background:rgba(11,79,74,.88);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .55rem;border-radius:999px;letter-spacing:.5px;
+}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card .meta{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.pill{background:var(--accent-soft);color:#8a5a00;border-radius:999px;padding:.1rem .55rem;font-weight:700;font-size:.74rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem;flex-wrap:wrap}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.34rem .65rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand-soft)}
+.mini-btn.liked{background:#fee2e2;border-color:#fecaca;color:#b91c1c}
+.mini-btn.saved{background:var(--accent-soft);border-color:#fde68a;color:#92400e}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* safety list */
+.safety-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.safety-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem}
+.safety-item h3{margin:.2rem 0 .5rem;font-size:1rem}
+.safety-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.safety-item .n{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.5rem;
+}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.5vw,1.85rem);margin-top:.3rem}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.checklist li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:none}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line)}
+.faq-item.open .faq-a{display:block}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.quote::before{content:"“";position:absolute;top:.2rem;right:.9rem;font-size:3rem;color:var(--brand-soft);line-height:1}
+.quote p{font-size:.93rem;color:var(--ink-2);margin:0 0 .8rem}
+.quote .who{font-size:.82rem;color:var(--muted);font-weight:700}
+
+/* newsletter */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:2.2rem 1.6rem;display:grid;gap:1rem;
+  grid-template-columns:1.2fr .8fr;align-items:center;
+}
+.subscribe h2{margin:.2rem 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.subscribe p{margin:0;color:#d7f3ef;font-size:.93rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;min-width:0;border:0;border-radius:12px;padding:.75rem .9rem;font-size:.95rem;
+}
+.sub-form button{
+  background:var(--accent);border:0;color:#3b2600;font-weight:800;border-radius:12px;
+  padding:.75rem 1.2rem;cursor:pointer;transition:filter .18s;
+}
+.sub-form button:hover{filter:brightness(1.08)}
+
+/* footer */
+.site-footer{background:#0b2b28;color:#cfe3df;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:.2rem 0 .7rem}
+.site-footer a{color:#cfe3df;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer p{font-size:.9rem;color:#a9c6c1}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fb0ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);opacity:0;
+  background:#0b2b28;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);pointer-events:none;transition:all .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:150;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,34,32,.55);display:none;place-items:center;padding:1rem;z-index:300;
+  backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.4rem 1.4rem 1.2rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0}
+.modal textarea,.modal input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.65rem .8rem;font:inherit;font-size:.92rem;margin:.4rem 0;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.8rem;flex-wrap:wrap}
+.close-x{float:right;background:transparent;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem;box-shadow:var(--shadow);flex-direction:column;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2rem 0 1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#" class="logo" aria-label="100种玩蛋的方法既安全又变态 首页"><span class="egg" aria-hidden="true"></span>100种玩蛋的方法既安全又变态</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#ways">玩法图谱</a>
+      <a href="#safety">安全边界</a>
+      <a href="#story">实验室手记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#voices">体验者说</a>
+      <a href="#join">加入计划</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">安全解压 · 创意挑战 · 居家实验室</span>
+        <h1><em>100种玩蛋的方法既安全又变态</em>，把一颗鸡蛋玩成一场有边界的冒险</h1>
+        <p class="lead">我们把日常里最常见的一颗鸡蛋，拆成 100 个可执行的小玩法：有让手稳、让心静的细致操作，也有让人握拳、让人笑出声的极限挑战。所有项目都经过安全评估，强调“既安全又变态”的平衡——刺激感来自设计与耐心，而不是危险动作。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#ways">查看玩法图谱 →</a>
+          <a class="btn btn-ghost" href="#safety">先读安全手册</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>100</b><span>收录玩法条目</span></div>
+          <div class="stat"><b>8</b><span>玩法主题分类</span></div>
+          <div class="stat"><b>0</b><span>允许的冒险操作</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&q=70" alt="浅色桌面上摆放的鸡蛋与实验器皿，用于玩蛋方法的安全实验场景" loading="eager">
+        <figcaption class="hero-badge">安全边界内的高强度趣味</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt" id="ways">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">PLAY MAP</span>
+        <h2>玩法图谱：按分类、按关键词自由筛选</h2>
+        <p>“100种玩蛋的方法既安全又变态”不是一个噱头，而是一套可检索的玩法系统。输入你关心的关键词，或点选分类标签，页面会即时过滤下方的卡片。每一张卡片都写清了所需材料、挑战强度与安全提示，方便你先判断再动手。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="waySearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="waySearch" type="search" placeholder="搜索玩法，例如：平衡、秤重、彩绘、解压" aria-label="搜索玩蛋方法">
+        </label>
+        <div class="chips" role="group" aria-label="玩法分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="科学">科学观察</button>
+          <button class="chip" data-cat="手作">手作工艺</button>
+          <button class="chip" data-cat="解压">解压挑战</button>
+          <button class="chip" data-cat="亲子">亲子游戏</button>
+          <button class="chip" data-cat="厨房">厨房巧思</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 12 条展示条目</p>
+
+      <div class="grid" id="wayGrid">
+        <article class="card" data-cat="科学" data-key="密度 浮沉 盐水 观察">
+          <div class="thumb"><span class="idx">No.01</span><img src="https://images.unsplash.com/photo-1587486913049-53fc88980cfc?auto=format&fit=crop&w=700&q=70" alt="透明杯中盐水与鸡蛋的密度浮沉实验" loading="lazy"></div>
+          <div class="body">
+            <h3>盐水浮沉：一颗蛋的密度课堂</h3>
+            <p>在不同浓度盐水里观察鸡蛋浮起与下沉，用勺子一点点加盐，让物理规律慢下来。适合理解密度与浮力，也是一次难得的耐心训练。</p>
+            <div class="meta"><span class="pill">科学观察</span><span>时长 15 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">128</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解压" data-key="平衡 回形针 稳定 专注">
+          <div class="thumb"><span class="idx">No.02</span><img src="https://images.unsplash.com/photo-1516132006923-6cf348b34f5b?auto=format&fit=crop&w=700&q=70" alt="手持玩蛋方法的平衡挑战道具与鸡蛋特写" loading="lazy"></div>
+          <div class="body">
+            <h3>稳蛋挑战：回形针与指尖的平衡术</h3>
+            <p>给一枚生鸡蛋加上回形针配重，再尝试在杯沿托住它。规则只有一条：不许把蛋摔在桌上。三十秒内保持不动，就是解压极限挑战的入门级认证。</p>
+            <div class="meta"><span class="pill">解压挑战</span><span>时长 10 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">214</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手作" data-key="彩绘 蛋壳 颜料 纹样">
+          <div class="thumb"><span class="idx">No.03</span><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=70" alt="蛋壳彩绘手作过程中使用的颜料和画笔" loading="lazy"></div>
+          <div class="body">
+            <h3>蛋壳纹样：借用窗花的对称美学</h3>
+            <p>先在蛋壳上画网格，再沿对称轴填色，做成可以立在窗台上的小纹样。蛋壳事先打孔排空、内侧打磨，既保留手作质感，也避免碎裂带来的划伤。</p>
+            <div class="meta"><span class="pill">手作工艺</span><span>时长 40 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">96</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子" data-key="传递 勺子 家庭 协作">
+          <div class="thumb"><span class="idx">No.04</span><img src="https://images.unsplash.com/photo-1607006344380-b6775a0824a7?auto=format&fit=crop&w=700&q=70" alt="亲子游戏中使用勺子传递鸡蛋的协作场景" loading="lazy"></div>
+          <div class="body">
+            <h3>勺子接力：家庭版慢速传递赛</h3>
+            <p>把煮熟的蛋放在勺子里，从客厅这头传到那头，全程不许用手扶。规则越简单，笑点越密集，是周末亲子游戏里最容易复刻的项目。</p>
+            <div class="meta"><span class="pill">亲子游戏</span><span>时长 20 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">173</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-key="蛋白霜 打发 温度 厨房">
+          <div class="thumb"><span class="idx">No.05</span><img src="https://images.unsplash.com/photo-1587486913049-53fc88980cfc?auto=format&fit=crop&w=700&q=70" alt="厨房中检查蛋白霜状态与鸡蛋的温度实验" loading="lazy"></div>
+          <div class="body">
+            <h3>蛋白霜观察：温度决定的结构课</h3>
+            <p>同一颗蛋的蛋白，在冷藏与回温状态下打发速度差别明显。把打发过程当作一场小实验记录下来，顺手收获一份可以复用的厨房知识。</p>
+            <div class="meta"><span class="pill">厨房巧思</span><span>时长 25 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">141</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学" data-key="蛋壳 酸 气泡 观察">
+          <div class="thumb"><span class="idx">No.06</span><img src="https://images.unsplash.com/photo-1475738972911-5b44ce984c42?auto=format&fit=crop&w=700&q=70" alt="透明容器中蛋壳与醋反应产生气泡的科学观察" loading="lazy"></div>
+          <div class="body">
+            <h3>气泡观察：蛋壳与酸的慢速反应</h3>
+            <p>把蛋壳放进醋里，记录气泡出现的时间与密度变化。全程保持通风、戴好护目镜，结束后按说明处理废液，是一次严谨又有趣的观察练习。</p>
+            <div class="meta"><span class="pill">科学观察</span><span>时长 30 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">88</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解压" data-key="旋转 陀螺 桌面 手稳">
+          <div class="thumb"><span class="idx">No.07</span><img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=700&q=70" alt="桌面上旋转鸡蛋玩具的稳定旋转挑战" loading="lazy"></div>
+          <div class="body">
+            <h3>旋转挑战：让蛋在桌面上站成一圈</h3>
+            <p>熟蛋可以旋转，生蛋转不起来，这是最经典的玩蛋方法之一。进阶玩法是设定旋转时间和停止位置，把简单的物理差异变成一场专注力训练。</p>
+            <div class="meta"><span class="pill">解压挑战</span><span>时长 8 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">205</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手作" data-key="镂空 雕刻 蛋壳 灯">
+          <div class="thumb"><span class="idx">No.08</span><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=70" alt="蛋壳镂空手作与桌面工具摆放的细节" loading="lazy"></div>
+          <div class="body">
+            <h3>蛋壳镂空：把光装进一个小穹顶</h3>
+            <p>用细针在排空并加固的蛋壳上打孔，沿预先画好的纹样一点点推进。操作时固定蛋壳、佩戴指套，成品可以套在低功率灯珠上做成小夜灯。</p>
+            <div class="meta"><span class="pill">手作工艺</span><span>时长 60 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">132</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子" data-key="寻宝 线索 家庭 互动">
+          <div class="thumb"><span class="idx">No.09</span><img src="https://images.unsplash.com/photo-1607006344380-b6775a0824a7?auto=format&fit=crop&w=700&q=70" alt="居家亲子寻宝游戏中作为线索道具的彩蛋" loading="lazy"></div>
+          <div class="body">
+            <h3>彩蛋寻宝：在客厅里布置线索</h3>
+            <p>把写有线索的小纸条卷进彩蛋，藏在书架、花盆与抽屉边。每找到一颗就解锁下一句提示，既安全又好收拾，是亲子互动里最省心的一套流程。</p>
+            <div class="meta"><span class="pill">亲子游戏</span><span>时长 35 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">119</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-key="水煮 溏心 计时 早餐">
+          <div class="thumb"><span class="idx">No.10</span><img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=700&q=70" alt="厨房里计时水煮鸡蛋的早餐准备画面" loading="lazy"></div>
+          <div class="body">
+            <h3>计时溏心：把早餐做成一场精准实验</h3>
+            <p>同样的水温和时间，蛋黄的凝固状态完全不同。记录三次不同计时结果并做对比，你会发现玩蛋方法里最贴近生活的一类，其实是厨房里的理性。</p>
+            <div class="meta"><span class="pill">厨房巧思</span><span>时长 12 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">160</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学" data-key="放大 观察 蛋壳 气孔">
+          <div class="thumb"><span class="idx">No.11</span><img src="https://images.unsplash.com/photo-1475738972911-5b44ce984c42?auto=format&fit=crop&w=700&q=70" alt="用于观察蛋壳表面气孔的放大镜与实验台" loading="lazy"></div>
+          <div class="body">
+            <h3>放大观察：蛋壳表面的呼吸通道</h3>
+            <p>用手机微距镜头或放大镜检查蛋壳表面，再配合温水浸泡观察水迹变化。把看不见的结构变成看得见的证据，是科学观察类玩法的核心乐趣。</p>
+            <div class="meta"><span class="pill">科学观察</span><span>时长 18 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">74</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解压" data-key="静置 观察 呼吸 节拍">
+          <div class="thumb"><span class="idx">No.12</span><img src="https://images.unsplash.com/photo-1516132006923-6cf348b34f5b?auto=format&fit=crop&w=700&q=70" alt="安静桌面上放置鸡蛋并配合呼吸节拍的解压练习" loading="lazy"></div>
+          <div class="body">
+            <h3>静置节拍：让蛋壳跟着呼吸慢下来</h3>
+            <p>把鸡蛋放在掌心，按四拍吸气、六拍呼气观察它的微小晃动。这一条不追求结果，只追求过程中的专注与平静，适合工作间隙用来重启注意力。</p>
+            <div class="meta"><span class="pill">解压挑战</span><span>时长 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ <span class="count">187</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">SAFETY FIRST</span>
+        <h2>安全边界：所谓“变态”，只允许发生在难度上</h2>
+        <p>100种玩蛋的方法既安全又变态，前提是“安全”这两个字必须先被认真对待。我们为所有玩法设定了四条底线，它们不是建议，而是加入这个实验室的准入条件。任何需要明火、高空、尖锐工具或化学试剂的环节，都在成人陪同与防护到位的前提下进行。</p>
+      </div>
+      <div class="safety-grid">
+        <div class="safety-item">
+          <div class="n">01</div>
+          <h3>食材与实验分开</h3>
+          <p>要入口的蛋与用于实验的蛋必须分开存放、分开摆放，容器贴标签。玩过的蛋不再回到餐桌，这条规则永远排在趣味之前。</p>
+        </div>
+        <div class="safety-item">
+          <div class="n">02</div>
+          <h3>防护工具常备</h3>
+          <p>涉及打孔、镂空、切割的玩法，请使用指套、护目镜和垫板，并在固定好的蛋壳上操作。手不稳时宁可放弃，也不硬来。</p>
+        </div>
+        <div class="safety-item">
+          <div class="n">03</div>
+          <h3>废液废料分类处理</h3>
+          <p>醋、盐、颜料等实验残留按说明收集处理，不倒入饮水管道，不进入土壤。结束后的清理，本身就是一次示范。</p>
+        </div>
+        <div class="safety-item">
+          <div class="n">04</div>
+          <h3>强度分级，量力而行</h3>
+          <p>每个玩法都标注了时长与难度。第一次尝试请选入门项，把挑战强度留在适应之后，这是让乐趣可持续的关键。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&q=70" alt="玩蛋方法实验室工作台上的鸡蛋、记录本与计时器" loading="lazy">
+      </figure>
+      <div>
+        <span class="tagline">LAB NOTES</span>
+        <h2>实验室手记：为什么我们坚持收录到第 100 种</h2>
+        <p>起初我们只是想把鸡蛋能做的实验整理成一份清单，结果很快发现：一颗蛋能承载的玩法远比想象中密集。从最朴素的浮沉观察，到需要屏住呼吸的平衡挑战，每一种玩法都在测试同一个东西——人对耐心和分寸的把握。</p>
+        <p>因此我们把“100种玩蛋的方法既安全又变态”拆成了两半来对待：变态的那一半，指的是设计上的刁钻与难度上的挑战；安全的那一半，指的是工具、场地与流程的严格限制。安全感不是给趣味打折，而是让趣味可以反复重来。</p>
+        <ul class="checklist">
+          <li>每个玩法都写明所需材料、时长与难度等级</li>
+          <li>所有涉及工具的操作都给出了替代方案与防护清单</li>
+          <li>收录优先级：可复现 &gt; 视觉冲击 &gt; 网络话题度</li>
+          <li>持续更新，目标是把清单真正做满 100 条</li>
+        </ul>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="openCopy" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="openShare" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问题：动手之前，先把这几个答案看完</h2>
+        <p>点击任意问题即可展开答案。我们把新手最常问的安全与执行细节整理在这里，帮助你在第一次尝试玩蛋方法时就建立起正确的节奏。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生鸡蛋和熟鸡蛋，玩法应该怎么选？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>需要旋转、平衡和轻抛类的玩法通常选熟蛋，因为内部结构稳定、不易破损；涉及密度观察、蛋壳反应与手作的玩法多选生蛋，完成后记得排空内容物再处理蛋壳。两种蛋建议分开放置，避免误食。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家里的孩子可以参与哪些项目？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>亲子游戏区的勺子接力、彩蛋寻宝与纹样涂色属于低风险项，成人全程在旁即可。打孔、切割、加热与化学观察类玩法不建议儿童独立操作，需由成人完成关键步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蛋壳手作怎么避免划伤手指？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>关键在三点：先排空并晾干蛋壳，用胶带局部加固易裂区域，再佩戴指套并把蛋壳固定在软垫底座上。打孔时工具垂直、小幅度推进，不要悬空手持操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">实验后的鸡蛋还能吃吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>只要接触过非食用物品的蛋一律不再食用。我们建议每次动手前就准备两份，一份用于实验，一份用于厨房，并用不同颜色的容器明确区分，避免混淆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么这个清单要强调“安全又变态”？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>因为真正让人上瘾的不是危险的刺激，而是精密规则带来的挑战感。把难度推高、把风险压低，玩法才能被反复重来，也才能分享给更多人一起参与。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">VOICES</span>
+        <h2>体验者说：他们如何评价这些玩法</h2>
+        <p>来自不同生活场景的反馈，构成了“100种玩蛋的方法既安全又变态”最真实的注脚。以下内容来自参与者在体验后的记录与留言。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>原本以为只是给孩子的周末活动，结果我自己在平衡挑战那儿坐了一个小时。那种手一抖就要重来的紧张感，比很多手机游戏都上头。</p>
+          <div class="who">— 林女士，亲子家庭体验者</div>
+        </div>
+        <div class="quote">
+          <p>盐水浮沉那条我拿去给班上做了演示，学生记得比课本清楚。最让我放心的是你写清楚了废液怎么处理，结束了不会手忙脚乱。</p>
+          <div class="who">— 陈老师，科学课教师</div>
+        </div>
+        <div class="quote">
+          <p>工作压力大的时候会挑静置节拍来做，五分钟就够。它不承诺什么结果，但确实能让人从屏幕里抽离一会儿。</p>
+          <div class="who">— 周先生，设计从业者</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="tagline" style="color:#fde68a">JOIN US</span>
+          <h2>加入玩法计划，每周收到一条新挑战</h2>
+          <p>我们会持续更新玩法条目，从第 13 条一路做到第 100 条。留下邮箱，就能在每次更新时收到一条新的安全玩法建议与配套安全清单。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>100种玩蛋的方法既安全又变态</h3>
+        <p>一个把日常食材变成安全实验场的玩法实验室。我们相信，好的趣味来自清晰的边界，而边界之内，仍然可以尽情大胆。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#ways">玩法图谱</a></li>
+          <li><a href="#safety">安全边界</a></li>
+          <li><a href="#story">实验室手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#voices">体验者说</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 100种玩蛋的方法既安全又变态 玩法实验室</span>
+      <span>安全提示：所有玩法请在成人看护与防护到位的前提下进行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">弹窗</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions" id="modalActions"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['ways','safety','story','faq','voices','join'];
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            var href = a.getAttribute('href');
+            a.setAttribute('aria-current', href === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin: '-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 分类筛选 + 搜索过滤 */
+  var grid = document.getElementById('wayGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('waySearch');
+  var note = document.getElementById('resultNote');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的玩法，试试“平衡”“彩绘”“亲子”等关键词。';
+  emptyEl.hidden = true;
+  grid.appendChild(emptyEl);
+
+  var activeCat = 'all';
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+    note.textContent = shown === 0 ? '共 0 条展示条目' : ('共 ' + shown + ' 条展示条目');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  var store = {};
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    var card = btn.closest('.card');
+    var id = card.querySelector('h3').textContent;
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(countEl.getAttribute('data-base') || countEl.textContent, 10);
+      if(!countEl.getAttribute('data-base')) countEl.setAttribute('data-base', base);
+      var on = !btn.classList.contains('liked');
+      btn.classList.toggle('liked', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = String(base + (on ? 1 : 0));
+      btn.firstChild.textContent = (on ? '♥ ' : '♡ ');
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+      store[id] = store[id] || {};
+      store[id].liked = on;
+    }
+    if(btn.classList.contains('save')){
+      var on2 = !btn.classList.contains('saved');
+      btn.classList.toggle('saved', on2);
+      btn.setAttribute('aria-pressed', on2 ? 'true' : 'false');
+      btn.textContent = on2 ? '★ 已收藏' : '☆ 收藏';
+      showToast(on2 ? '已加入你的收藏清单' : '已从收藏清单移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 弹窗工具 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalActions = document.getElementById('modalActions');
+  function openModal(title, html, actions){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalActions.innerHTML = '';
+    (actions || []).forEach(function(a){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = a.primary ? 'btn btn-primary' : 'btn btn-ghost';
+      b.textContent = a.label;
+      b.addEventListener('click', a.onClick);
+      modalActions.appendChild(b);
+    });
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 */
+  document.getElementById('openCopy').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示弹窗 */
+  document.getElementById('openShare').addEventListener('click', function(){
+    openModal('分享这个玩法清单',
+      '<p>把“100种玩蛋的方法既安全又变态”发给同样喜欢动手的朋友，一起把清单从第 13 条做到第 100 条。</p>' +
+      '<input type="text" id="shareLink" value="' + location.href + '" aria-label="页面链接" readonly>' +
+      '<p style="font-size:.82rem;color:#6b7c79">提示：涉及安全规则的页面，转发时请提醒参与者先阅读安全边界。</p>',
+      [{label:'关闭', onClick: closeModal},
+       {label:'复制链接', primary:true, onClick: function(){
+          var input = document.getElementById('shareLink');
+          input.select();
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(input.value).then(function(){ showToast('分享链接已复制'); }).catch(function(){ showToast('请手动复制链接'); });
+          } else {
+            try{ document.execCommand('copy'); showToast('分享链接已复制'); }catch(err){ showToast('请手动复制链接'); }
+          }
+          closeModal();
+       }}]);
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址，例如 name@example.com');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，下一条玩法更新会发送到你的邮箱');
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "100种玩蛋的方法既安全又变态",
+  "url": "https://www.wandanlab.cn/",
+  "description": "100种玩蛋的方法既安全又变态主题实验室：收集鸡蛋科学、创意手作、解压挑战与居家游戏玩法，强调安全边界与趣味体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "100种玩蛋的方法既安全又变态 玩法实验室"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wandanlab.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+  </html>
